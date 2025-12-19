@@ -19,6 +19,21 @@ const router = createRouter({
             path: '/analyze/:id?',
             name: 'analyze',
             component: AnalyzerView
+        },
+        {
+            path: '/graph',
+            name: 'graph',
+            component: () => import('../views/KnowledgeGraphView.vue')
+        },
+        {
+            path: '/gallery',
+            name: 'gallery',
+            component: () => import('../views/GalleryView.vue')
+        },
+        {
+            path: '/history',
+            name: 'history',
+            component: () => import('../views/HistoryView.vue')
         }
     ]
 })
